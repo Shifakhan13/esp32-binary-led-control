@@ -40,19 +40,18 @@ Alternate LEDs glow according to binary bits.
 ## Screenshots
 
 ### circuit
-![Circuit](screenshots/circuit.png)
+![Circuit](circuit.png)
 
 ### Output1
-![Output](screenshots/output1.png)
+![Output1](output1.png)
 
 ### Output2
-![Output](screenshots/output2.png)
+![Output2](output2.png)
 
 ### Output3
-![Output](screenshots/output3.png)
+![Output3](output3.png)
 
-### diagram.json
-![Output](screenshots/diagram.json.html)
+
 
 
 ---
