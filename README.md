@@ -39,11 +39,21 @@ Alternate LEDs glow according to binary bits.
 
 ## Screenshots
 
-### Circuit Setup
+### circuit
 ![Circuit](screenshots/circuit.png)
 
-### Serial Monitor Output
-![Output](screenshots/output.png)
+### Output1
+![Output](screenshots/output1.png)
+
+### Output2
+![Output](screenshots/output2.png)
+
+### Output3
+![Output](screenshots/output3.png)
+
+### diagram.json
+![Output](screenshots/diagram.json.html)
+
 
 ---
 
